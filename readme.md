@@ -167,6 +167,7 @@ Use intentionally vulnerable applications and local targets before attempting an
 ### CTF learning material
 
 - [CyLab CTF Primer](https://github.com/CyLabAcademy/ctf-primer) — textbook-style guide organized by common CTF challenge categories
+- [Google CTF](https://github.com/google/google-ctf) — challenge source and supporting files from Google's CTF competitions; useful for practicing web, crypto, pwn, and reverse-engineering challenges
 - [CTF repositories — most stars](https://github.com/topics/ctf?o=desc&s=stars)
 
 ### Specialized hands-on labs, ordered by GitHub stars
