@@ -3,6 +3,7 @@
 ## Stage 1 — Computers, Operating Systems, and Tools
 
 - Learn the basics of hardware, processes, memory, files, permissions, and how applications interact with the operating system.
+- **Computer architecture:** learn binary and hexadecimal, CPU components and registers, instruction cycles, the role of an instruction set architecture (ISA), memory hierarchy and caches, and how programs use memory and execute instructions.
 - Use the Linux terminal for navigation, search, permissions, processes, services, packages, and logs.
 - Get familiar with Windows, PowerShell, users and groups, services, Event Viewer, and Windows logs.
 - Use Git, an editor, virtual machines, and snapshots to manage notes, code, and lab environments.
