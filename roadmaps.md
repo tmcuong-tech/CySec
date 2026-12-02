@@ -2,6 +2,7 @@
 
 ## Stage 1 — Computers, Operating Systems, and Tools
 
+- **Computer architecture:** learn binary and hexadecimal, CPU components and registers, instruction cycles, the role of an instruction set architecture (ISA), memory hierarchy and caches, and how programs use memory and execute instructions.
 - Learn the basics of hardware, processes, memory, files, permissions, and how applications interact with the operating system.
 - **Computer architecture:** learn binary and hexadecimal, CPU components and registers, instruction cycles, the role of an instruction set architecture (ISA), memory hierarchy and caches, and how programs use memory and execute instructions.
 - Use the Linux terminal for navigation, search, permissions, processes, services, packages, and logs.
