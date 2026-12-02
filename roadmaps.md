@@ -1,7 +1,5 @@
 # Cybersecurity Learning Roadmap
 
-This roadmap takes beginners from IT foundations to hands-on practice and a specialization. You do not need to study every technology to the same depth: complete the foundations, then choose a primary path. Test only systems you own or are explicitly authorized to assess, and prioritize isolated labs.
-
 ## Stage 1 — Computers, Operating Systems, and Tools
 
 - Learn the basics of hardware, processes, memory, files, permissions, and how applications interact with the operating system.
